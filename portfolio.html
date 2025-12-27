@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Portfolio</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-image: url(bolg3.jpeg);
+            background-size: cover;
+            background-repeat: no repeat;
+            background-position: center;
+        }
+
+        div {
+            text-align: center;
+            padding: 20px;
+            margin: auto;
+
+            p {
+                text-align:center;
+            }
+        }
+
+        header {
+            background-color: #416174;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: rgb(99, 147, 192);
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+        }
+
+        main {
+            flex: 3;
+
+        }
+
+        .blog-card {
+            background: linear-gradient(#f5f7f6,#5ca0f2);
+            display: flex;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .blog-card img {
+            width: 220px;
+            object-fit: cover;
+
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-content h2 {
+            margin-bottom: 8px;
+        }
+
+        .date {
+            font-size: 14px;
+            color: gray;
+            margin-bottom: 10px;
+
+        }
+        .blog-content a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #2563eb;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .blog-content a:hover {
+            text-decoration: underline;
+        }
+
+        aside {
+            flex: 1;
+            background: linear-gradient(#f5f7f6,#5ca0f2);
+            padding: 20px;
+            height: fit-content;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        aside ul {
+            list-style: none;
+        }
+        aside li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #84a7d4;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>My Blog Portfolio</h1>
+        <p>Learning, Sharing & Growing</p>
+    </header>
+
+    <nav>
+
+        <a href="#">Home</a>
+        <a href="#">Blogs</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div>
+        <aside>
+
+    <h3>About Me</h3>
+        <p>
+
+            I am A student learning frontend development using HTML and CSS.
+            This blog website is created as a resume project.
+        </p>
+        
+        
+        <h3>Categories</h3>
+        <ul>
+            <li>Web Development</li>
+            <li>HTML & CSS</li>
+            <li>Portfolio</li>
+            <li>Career</li>
+        </ul>
+    </aside>
+    
+    </div>
+ 
+
+    <div class="container">
+
+        <main>
+
+            <div class="blog-card">
+                <img src="blog6.jpeg" alt="Web Development">
+                <div class="blog-content">
+
+                    <h2>Introduction to Web Development</h2>
+                    <p class="date">March 10, 2025</p>
+                    <p>
+
+                        Web development is the process of creating websites using technologies
+                        like HTML, CSS, and JavaScript.
+                    </p>
+
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="blog5.jpeg" alt="HTML CSS">
+
+                <div class="blog-content">
+
+                    <h2>Why HTML & CSS Are Important</h2>
+                    <p class="date">March 15, 2025</p>
+                    <p>
+
+                        HTML provides structure while CSS adds desgin.
+                        Together they form the foundation of web development.
+                    </p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="blog4.jpeg" alt="Portfolio">
+                <div class="blog-content">
+                    <h2>How to Build a Good Portfolio</h2>
+                    <p class="date">March 20, 2025</p>
+                    <p>
+
+                        A strong portfolio highlights your skills, projects,
+                        and creativity in a simple and clean way.
+                    </p>
+
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </main>
+    
+    </div>
+
+    <footer>
+        <p>@ 2025 Blog Portfolio</p>
+        <p>Email: myportfolio@email.com</p>
+    </footer>
+    
+</body>
+</html>
